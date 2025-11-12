@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحتي الشخصية</title>
+    
+    <!-- ربط أيقونات Font Awesome للشعارات -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- ربط خط عربي جميل من Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+
+    <!-- بداية كود الـ CSS المدمج -->
+    <style>
+        /* إعدادات عامة للصفحة */
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            direction: rtl;
+        }
+
+        /* الحاوية الرئيسية للمحتوى */
+        .container {
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        /* قسم الملف الشخصي */
+        .profile img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 5px solid #e4e6eb;
+            margin-bottom: 15px;
+            object-fit: cover;
+        }
+
+        .profile h1 {
+            font-size: 28px;
+            margin: 10px 0;
+            color: #1c1e21;
+        }
+
+        .profile p {
+            font-size: 16px;
+            color: #606770;
+            line-height: 1.5;
+        }
+
+        /* قسم الروابط */
+        .links {
+            margin-top: 30px;
+        }
+
+        .links a {
+            display: block;
+            background-color: #1877f2;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 15px 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        }
+
+        /* أيقونات Font Awesome */
+        .links a i {
+            margin-left: 10px;
+            font-size: 20px;
+        }
+
+        /* تأثير عند تمرير الفأرة على الروابط */
+        .links a:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        /* تلوين خاص لكل رابط */
+        .links a:nth-child(1) { background-color: #E4405F; } /* انستغرام */
+        .links a:nth-child(2) { background-color: #1DA1F2; } /* تويتر */
+        .links a:nth-child(3) { background-color: #0077B5; } /* لينكدإن */
+        .links a:nth-child(4) { background-color: #1877f2; } /* فيسبوك (تم تعديل اللون) */
+        .links a:nth-child(5) { background-color: #FF0000; } /* يوتيوب */
+        .links a:nth-child(6) { background-color: #34A853; } /* جيميل */
+
+        /* لجعل التصميم متجاوباً مع الشاشات الصغيرة */
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+            .profile h1 {
+                font-size: 24px;
+            }
+            .links a {
+                font-size: 16px;
+            }
+        }
+    </style>
+    <!-- نهاية كود الـ CSS المدمج -->
+
+</head>
+<body>
+
+    <div class="container">
+        <!-- معلوماتك الشخصية -->
+        <div class="profile">
+            <!-- ضع رابط صورتك الشخصية هنا -->
+            <img src="C:\Users\windows\Desktop\PSC_WEB\psc.png" alt="صورتك الشخصية">
+            <h1>Political Science Club</h1>
+            <p>نادي العلوم السياسية في كلية الحقوق والعلوم السياسية جامعة ورقلة</p>
+        </div>
+
+        <!-- روابط وسائل التواصل الاجتماعي -->
+        <div class="links">
+            <!-- لكل رابط، قم بتغيير "#" إلى رابط حسابك وغيّر النص إذا أردت -->
+            <a href="#" target="_blank">
+                <i class="fab fa-instagram"></i> تابعنا على انستغرام
+            </a>
+            <a href="#" target="_blank">
+                <i class="fab fa-twitter"></i> تابعنا على تويتر (X)
+            </a>
+            <a href="#" target="_blank">
+                <i class="fab fa-linkedin"></i> ملفنا على لينكدإن
+            </a>
+            <!-- تم تعديل هذا الرابط ليصبح فيسبوك -->
+            <a href="https://facebook.com/your_profile" target="_blank">
+                <i class="fab fa-facebook-f"></i> تابعنا على فيسبوك
+            </a>
+            <a href="#" target="_blank">
+                <i class="fab fa-youtube"></i> قناتنا على يوتيوب
+            </a>
+            <a href="#" target="_blank">
+                <i class="fas fa-envelope"></i> راسلنا عبر البريد الإلكتروني
+            </a>
+            <!-- يمكنك إضافة المزيد من الروابط بنفس الطريقة -->
+        </div>
+    </div>
+
+</body>
+</html>
